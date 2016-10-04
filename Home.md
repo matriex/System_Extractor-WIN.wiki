@@ -1,2 +1,3 @@
 Welcome to the System_Extractor wiki!
-Exractor powered by Batch script...
+
+System.new.dat extractor 
